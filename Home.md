@@ -1,1 +1,1 @@
-Welcome to the VBA-DynamicArray wiki!
+Please see the [Docs site](https://senipah.github.io/VBA-Better-Array/).
